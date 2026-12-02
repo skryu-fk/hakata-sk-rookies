@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import ActivityTable from "@/components/ActivityTable";
 import { RecruitStatusStrip } from "@/components/RecruitStatus";
+import { OffseasonStrip } from "@/components/OffseasonNotice";
 import { SubHeader, SubHero, SubFooter } from "@/components/SubPageChrome";
 
 export const metadata: Metadata = {
@@ -16,6 +17,7 @@ export default function ActivityPage() {
   return (
     <>
       <SubHeader />
+      <OffseasonStrip />
       <RecruitStatusStrip />
       <main>
         <SubHero

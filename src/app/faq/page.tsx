@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import FaqSection from "@/components/FaqSection";
 import { RecruitStatusStrip } from "@/components/RecruitStatus";
+import { OffseasonStrip } from "@/components/OffseasonNotice";
 import { SubHeader, SubHero, SubFooter } from "@/components/SubPageChrome";
 import { MANAGER_OPEN } from "@/data/recruit";
 import { FAQS } from "@/data/faq";
@@ -37,6 +38,7 @@ export default function FaqPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
       <SubHeader />
+      <OffseasonStrip />
       <RecruitStatusStrip />
       <main>
         <SubHero

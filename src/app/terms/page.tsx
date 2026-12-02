@@ -3,6 +3,7 @@ import path from "node:path";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RecruitStatusStrip } from "@/components/RecruitStatus";
+import { OffseasonStrip } from "@/components/OffseasonNotice";
 import { SubHeader, SubHero, SubFooter } from "@/components/SubPageChrome";
 import { renderMarkdown } from "@/lib/markdown";
 import { TERMS } from "@/data/terms";
@@ -31,6 +32,7 @@ export default function TermsPage() {
   return (
     <>
       <SubHeader />
+      <OffseasonStrip />
       <RecruitStatusStrip />
       <main>
         <SubHero

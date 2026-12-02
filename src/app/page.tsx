@@ -8,6 +8,7 @@ import MobileMenu    from "@/components/MobileMenu";
 import PracticeCalendar from "@/components/PracticeCalendar";
 import ActivityTable from "@/components/ActivityTable";
 import { RecruitStatusBar, RecruitStatusPanel } from "@/components/RecruitStatus";
+import { OffseasonBoard } from "@/components/OffseasonNotice";
 import LeagueSection from "@/components/LeagueSection";
 import {
   MANAGER_COST,
@@ -1245,6 +1246,8 @@ export default async function Home() {
       <Header />
       <main>
         <HeroSection memberCount={memberCount} />
+        {/* オフシーズン中は、ヒーローの直下にいちばん目立つ形で出す */}
+        <OffseasonBoard />
         {/* 募集を休止している間は、ヒーローの直下に必ず出す（見落とされないように） */}
         {(MANAGER_OPEN || !RECRUIT_OPEN) && <RecruitStatusBar />}
         {/* 「どんなチーム → どこで・いくら → いつ → 強み → 目標 → 募集 → 支援」の順。

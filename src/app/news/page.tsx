@@ -3,6 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { getNews, CATEGORY_STYLES } from "@/data/news";
 import { RecruitStatusStrip } from "@/components/RecruitStatus";
+import { OffseasonStrip } from "@/components/OffseasonNotice";
 import { RECRUIT_OPEN } from "@/data/recruit";
 
 const TEAM_NAME_JP = "博多SKルーキーズ";
@@ -39,6 +40,7 @@ export default async function NewsIndexPage() {
         </div>
       </header>
       {/* 募集を休止している間は、下層ページでもヘッダー直下で知らせる */}
+      <OffseasonStrip />
       {!RECRUIT_OPEN && <RecruitStatusStrip />}
 
       <main className="bg-white">

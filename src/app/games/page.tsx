@@ -4,6 +4,7 @@ import Image from "next/image";
 import Scoreboard, { type ScoreboardData } from "@/components/Scoreboard";
 import GameResults from "@/components/GameResults";
 import { RecruitStatusStrip } from "@/components/RecruitStatus";
+import { OffseasonStrip } from "@/components/OffseasonNotice";
 import { RECRUIT_OPEN } from "@/data/recruit";
 import { getGames, record } from "@/data/games";
 import { getPractices } from "@/data/practices";
@@ -120,6 +121,7 @@ export default async function GamesPage({
           </Link>
         </div>
       </header>
+      <OffseasonStrip />
       {!RECRUIT_OPEN && <RecruitStatusStrip />}
 
       <main className="bg-white">

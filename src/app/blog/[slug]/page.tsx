@@ -4,6 +4,7 @@ import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getBlogs, getBlogBySlug, blogPosts } from "@/data/blog";
 import { RecruitStatusStrip } from "@/components/RecruitStatus";
+import { OffseasonStrip } from "@/components/OffseasonNotice";
 import { RECRUIT_OPEN } from "@/data/recruit";
 
 const TEAM_NAME_JP = "博多SKルーキーズ";
@@ -81,6 +82,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
       </header>
       {/* 募集を休止している間は、下層ページでもヘッダー直下で知らせる */}
+      <OffseasonStrip />
       {!RECRUIT_OPEN && <RecruitStatusStrip />}
 
       <main className="bg-white">
